@@ -1,0 +1,1 @@
+{"entry":"client/dist/index.html","managedCronJobs":[{"action":"discoverDeals","id":"ling-ji-dan-discover","schedule":"interval 6h"},{"action":"dailyDigest","id":"ling-ji-dan-daily-digest","schedule":"daily 09:00 Asia/Shanghai"}],"name":"领鸡蛋","platformVersion":29,"runtime":"typescript","slug":"ling-ji-dan"}
