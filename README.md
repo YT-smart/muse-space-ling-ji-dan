@@ -32,7 +32,9 @@ AI 免费福利散落在模型官网、云厂商公告和社区活动里，限�
 
 ## 安装
 
-在社区平台的空间详情页复制安装提示词，发给 Muse 即可。
+在 [Easy Muse](https://bosiai.xyz/spaces) 的空间详情页复制安装提示词，发给 Muse 即可。
+
+> [Easy Muse](https://bosiai.xyz)：Muse 中文用户的第一站，邀请码、空间、提示词和教程都在这里。
 
 ## 许可证
 
